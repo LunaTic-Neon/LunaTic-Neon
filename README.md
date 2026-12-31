@@ -1,63 +1,10 @@
-# Hi, I'm Neon
 
-**AI Student & Developer**
+<div align="center">
 
-I'm interested in building software with **AI, data, and creative technologies**.
+<img src="https://github-readme-stats.vercel.app/api?username=LunaTic-Neon&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180"/>
 
-`Machine Learning` `Deep Learning` `Data Analysis` `Web` `Unity`
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LunaTic-Neon&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 
----        
+<img src="https://streak-stats.demolab.com?user=LunaTic-Neon&theme=tokyonight&hide_border=true" width="70%"/>
 
-## Current Projects
-
-### 🎓 AI Project Management Service
-
-A web-based graduation project that uses AI to analyze meeting notes and project data, then organize them through a project management dashboard.
-
-**Tech**
-`AI API` `OAuth` `Web`
-
-## Selected Projects
-
-### 🧠 AI-Generated Image Detection
-
-A deep learning project that predicts whether an image was generated or modified by AI.
-
-`Python` `PyTorch`
-
-### 🤖 AI Agent Racing
-
-A machine learning project where AI agents learn to reach the finish line as quickly as possible.
-
-`Python` `Machine Learning`
-
-### 📊 Data Analysis
-
-A data analysis project examining the potential economic and strategic impact of introducing nuclear-powered submarines in South Korea.
-
-`Python` `Pandas` `NumPy` `Matplotlib`
-
----
-
-## Tech Stack
-
-**Languages**
-`Python` `Java` `C` `C#`
-
-**AI / Data**
-`PyTorch` `Pandas` `NumPy` `Matplotlib`
-
-**Tools**
-`Git` `GitHub` `Unity`
-
----
-
-## Currently Learning
-
-`AI Agents` `Computer Vision` `Generative AI` `Web AI Integration`
-
----
-
-<p align="center">
-  <i>Learning by building.</i>
-</p>
+</div>
